@@ -1,0 +1,8 @@
+# 민감 정보: GitHub에 올리지 않음
+finance/
+career/
+.env
+node_modules/
+*.key
+*.pem
+secrets*
